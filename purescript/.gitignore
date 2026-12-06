@@ -1,0 +1,9 @@
+node_modules/
+.spago/
+output/
+output-ide/
+input/
+aoc2026
+aoc2026.exe
+test-runner
+.psc-ide-port

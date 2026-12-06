@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "devDependencies": {
+    "purescript": "0.15.17",
+    "spago": "1.0.6"
+  },
+  "allowScripts": {
+    "purescript@0.15.17": true,
+    "ssh2@1.17.0": true,
+    "cpu-features@0.0.10": true
+  }
+}

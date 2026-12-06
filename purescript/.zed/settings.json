@@ -1,0 +1,15 @@
+{
+  "lsp": {
+    "purescript-language-server": {
+      "settings": {
+        "purescript": {
+          "addNpmPath": true,
+          "codegenTargets": ["corefn"],
+          // output/ BELONGS TO gopurs; ITS SOURCE DISCOVERY TRIPS OVER purs's FILES THERE.
+          "outputDirectory": "output-ide",
+          "buildCommand": "spago build --json-errors --output output-ide"
+        }
+      }
+    }
+  }
+}
